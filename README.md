@@ -1,0 +1,15 @@
+PORT=8989
+# JWT_SECRET=Doc!@#34
+API_BASE_URL=http://localhost:8989/api/
+DB_HOST=localhost
+DB_USER=postgres
+DB_PASSWORD= postgres@2025
+DB_NAME= doc_care
+DB_PORT=5432
+LOG_LEVEL=info
+REDIS_HOST=
+REDIS_PORT=
+REDIS_PASSWORD=
+ACCESS_TOKEN_SECRET_KEY=Doc!@#34
+
+Env File Details
