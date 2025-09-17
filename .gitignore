@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+logs/
+.env
+.env.local
+npm-debug.log
+yarn-error.log
